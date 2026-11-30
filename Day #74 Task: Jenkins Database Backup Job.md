@@ -29,9 +29,30 @@ For these kind of scenarios requiring changes to be done in a web UI, please tak
 
 
 ## Step1: Log in to Jenkins UI and create the job.
+<img width="758" height="207" alt="image" src="https://github.com/user-attachments/assets/d937e085-1bcb-4598-afbf-4dea92e228b4" />
+<img width="1329" height="544" alt="image" src="https://github.com/user-attachments/assets/17b54ba6-2d92-4c2d-8a5d-c22f83d948c1" />
+<img width="1356" height="506" alt="image" src="https://github.com/user-attachments/assets/96b6d702-1d60-40f6-a1e3-b8a3a4c018f1" />
+<img width="1213" height="458" alt="image" src="https://github.com/user-attachments/assets/50dd7cbf-145d-49a5-a0a2-f9d3ca5b1306" />
+
+- check the paths and directories of mentioned things ( kodekloud_db01 in stapp01 and /home/natasga/db_backups.)
+- - -  in stapp01
+```
+find / -name "kodekloud_db01"
+```
+- - -  in ststor01
+```
+ls -l /home/natasha/db_backups
+```
+
+  <img width="526" height="105" alt="image" src="https://github.com/user-attachments/assets/db3ae8b4-8790-43fd-b2a0-08beebaaf901" />
+
+  <img width="644" height="290" alt="image" src="https://github.com/user-attachments/assets/16b21fc3-b3df-4489-8746-8cbe64fd7f1d" />
+
+
 
 
 ## Step-2: Setup Passwordless connection between the Jenkins and stapp01 server.
+
 
 ## Step-3: Setup Passwordless connection between the stapp01 and the storage server.
 
