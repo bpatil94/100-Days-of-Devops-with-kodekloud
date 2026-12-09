@@ -51,7 +51,23 @@ ls -l /home/natasha/db_backups
 
 
 
-## Step-2: Setup Passwordless connection between the Jenkins and stapp01 server.
+## Step-2: Setup Passwordless connection between the Jenkins and stapp01 server. And check it too.
+- For generating
+```
+ssh-keygen -t rsa -b 4096
+```
+<img width="723" height="429" alt="image" src="https://github.com/user-attachments/assets/d296dee7-4a0c-4289-80c1-198a0b294916" />
+
+- For copying and checking ssh connection
+
+```
+ssh-copy-id tony@stapp01
+```
+```
+ssh tony@stapp01
+```
+<img width="709" height="344" alt="image" src="https://github.com/user-attachments/assets/7fbbc40a-f0d0-438b-8178-c8b17df5b820" />
+
 
 
 ## Step-3: Setup Passwordless connection between the stapp01 and the storage server.
