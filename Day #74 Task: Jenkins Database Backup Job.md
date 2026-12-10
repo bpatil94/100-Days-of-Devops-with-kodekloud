@@ -52,27 +52,56 @@ ls -l /home/natasha/db_backups
 
 
 ## Step-2: Setup Passwordless connection between the Jenkins and stapp01 server. And check it too.
+
+<img width="679" height="521" alt="image" src="https://github.com/user-attachments/assets/5d936d71-6a8a-411a-a937-eac83bcb5bf6" />
+
 - For generating
 ```
 ssh-keygen -t rsa -b 4096
 ```
-<img width="723" height="429" alt="image" src="https://github.com/user-attachments/assets/d296dee7-4a0c-4289-80c1-198a0b294916" />
+<img width="699" height="368" alt="image" src="https://github.com/user-attachments/assets/6627198d-d12e-46e9-9966-d69c3e788788" />
+ 
 
 - For copying and checking ssh connection
 
 ```
 ssh-copy-id tony@stapp01
 ```
+<img width="897" height="260" alt="image" src="https://github.com/user-attachments/assets/360aad2d-9a0b-4fd6-b490-436fe084a72d" />
+
 ```
 ssh tony@stapp01
 ```
-<img width="709" height="344" alt="image" src="https://github.com/user-attachments/assets/7fbbc40a-f0d0-438b-8178-c8b17df5b820" />
+<img width="411" height="74" alt="image" src="https://github.com/user-attachments/assets/5b8710ad-73c3-419b-aa9a-f93107a0359f" />
 
 
 
 ## Step-3: Setup Passwordless connection between the stapp01 and the storage server.
 
+- For generating
+```
+ssh-keygen -t rsa -b 4096
+```
+<img width="565" height="353" alt="image" src="https://github.com/user-attachments/assets/f47918cd-6092-4695-8740-5a81da545e12" />
+
+- For copying and checking ssh connection
+
+```
+ssh-copy-id natasha@ststor01
+```
+<img width="846" height="252" alt="image" src="https://github.com/user-attachments/assets/d3cabe07-ad42-4fa9-adae-77d8633a512b" />
+
+```
+ssh natasha@ststor01
+```
+<img width="442" height="83" alt="image" src="https://github.com/user-attachments/assets/7ab93380-c72c-4ebd-ab51-ab36b9d0868e" />
+
+
 ## Step-3: Configure the database-backup job with the 10 minutes schedule and the shell command to take backup from stapp01 and move it to storage server.
+
+<img width="1223" height="558" alt="image" src="https://github.com/user-attachments/assets/051aa934-ed61-4fb5-b82c-09553c5aa12c" />
+
+<img width="1220" height="506" alt="image" src="https://github.com/user-attachments/assets/85e51fc2-22af-4bc8-8f5a-235d6c7055b2" />
 
 ***Shell command to take the backup and copy between the servers.***
 --> Shell command to take the backup of the database from the stapp01 server and copy between the servers.
@@ -85,6 +114,19 @@ ssh tony@stapp01 "
 ```
 
 ## Step-4: Run the job and validate if the backup actually got created.
+
+<img width="1017" height="320" alt="image" src="https://github.com/user-attachments/assets/e9759842-d367-44f5-895e-7c357c292fc5" />
+
+- check in stapp01
+  
+  <img width="676" height="184" alt="image" src="https://github.com/user-attachments/assets/a2be5ffb-5570-436a-9fc1-37adbf32dcd1" />
+
+- check in ststor01
+
+  <img width="611" height="452" alt="image" src="https://github.com/user-attachments/assets/3654a063-2066-4b3e-9d9f-6674c893159d" />
+
+  <img width="620" height="370" alt="image" src="https://github.com/user-attachments/assets/533820a1-8f55-4253-a49c-0952b6b46fc6" />
+
 
 
 ***Now, you can wait for an additional 10 minutes to verify if the cron job is also working as expected and just wait for the job to get triggered.
