@@ -55,7 +55,7 @@ ls -l /home/natasha/db_backups
 
 <img width="679" height="521" alt="image" src="https://github.com/user-attachments/assets/5d936d71-6a8a-411a-a937-eac83bcb5bf6" />
 
-- For generating
+- For generating keys
 ```
 ssh-keygen -t rsa -b 4096
 ```
@@ -78,7 +78,7 @@ ssh tony@stapp01
 
 ## Step-3: Setup Passwordless connection between the stapp01 and the storage server.
 
-- For generating
+- For generating keys
 ```
 ssh-keygen -t rsa -b 4096
 ```
