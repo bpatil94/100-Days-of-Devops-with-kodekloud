@@ -75,13 +75,55 @@ Note:
 <img width="1102" height="377" alt="image" src="https://github.com/user-attachments/assets/1115e170-46d3-4135-a703-773c77ab9dcc" />
 
 
+<img width="1282" height="485" alt="image" src="https://github.com/user-attachments/assets/2320c1df-951e-4747-8505-368c67f86084" />
+
+
+
  - to solve the issue,  you need to upgrade the java version to 17. * . * (stable version). In stapp01.
 
    
 
 
 
-- Now, let’s create new credentials, so that Jenkins can use the credentials to ssh into the node.
+
 
   
 ## Step-3: Verify the status of the node.
+
+<img width="1306" height="489" alt="image" src="https://github.com/user-attachments/assets/0fc69e99-93f0-4e56-8ad3-b4bb5e667ec6" />
+
+
+- repeate the process for other two slaves( stapp02 and stapp03 )
+
+  **for stapp02**
+  - <img width="965" height="482" alt="image" src="https://github.com/user-attachments/assets/4df2c205-0d64-4cbd-8b26-99bb1ce8668b" />
+
+  <img width="1098" height="541" alt="image" src="https://github.com/user-attachments/assets/8d11346a-e3a6-4225-af13-19e8a3994203" />
+
+  <img width="1321" height="502" alt="image" src="https://github.com/user-attachments/assets/d9bafe75-1e08-403b-9d73-b9d9b747b6e1" />
+
+  <img width="1348" height="583" alt="image" src="https://github.com/user-attachments/assets/844cb99c-9ac8-49d3-9efb-240b2046325f" />
+
+
+
+    **for stapp03**
+
+  <img width="894" height="417" alt="image" src="https://github.com/user-attachments/assets/0e1849e9-ef84-4849-9dc6-f97906ab55d0" />
+
+  <img width="1205" height="598" alt="image" src="https://github.com/user-attachments/assets/069bde24-5525-46ca-9a64-e73462ec3b3a" />
+
+  <img width="1257" height="608" alt="image" src="https://github.com/user-attachments/assets/16c45368-4c68-4c52-a05a-cf7a12817256" />
+
+  <img width="1297" height="568" alt="image" src="https://github.com/user-attachments/assets/d6ac0b24-9f2d-4547-9265-8e60781244c9" />
+
+- finally All three agents are online and successfully connected.
+
+  <img width="1355" height="658" alt="image" src="https://github.com/user-attachments/assets/94654d14-50cb-4f06-bf13-74328e1239a6" />
+
+
+  
+
+
+
+
+
