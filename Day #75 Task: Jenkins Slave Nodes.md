@@ -74,7 +74,10 @@ Note:
 
 <img width="1102" height="377" alt="image" src="https://github.com/user-attachments/assets/1115e170-46d3-4135-a703-773c77ab9dcc" />
 
-![Uploading image.png…]()
+
+ - to solve the issue,  you need to upgrade the java version to 17. * . * (stable version). In stapp01.
+
+   
 
 
 
