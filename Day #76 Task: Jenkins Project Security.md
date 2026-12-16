@@ -76,4 +76,35 @@ Job: Packages job exists.
 
 This configuration ensures the users can log in, thus resolving the "missing the Overall/Read permission" error.
 
+## step3: Packages Job Configuration (The Child ACL)
+ - This stage applies the specific job-level permissions as required by the development team.
+
+    - Navigate to the Jenkins dashboard and open the Packages job.
+    - Click Configure in the left sidebar.
+    - Scroll to the Authorization section and check the box for "Enable project-based security."
+  
+      <img width="917" height="439" alt="image" src="https://github.com/user-attachments/assets/a1780d23-6b63-430b-a15d-af820ff8432a" />
+     
+      <img width="1290" height="593" alt="image" src="https://github.com/user-attachments/assets/9e7dab6c-452f-453c-bc29-23430e637f38" />
+
+      <img width="1338" height="611" alt="image" src="https://github.com/user-attachments/assets/0ea2eca3-127b-4693-834e-2c0538fe7bbc" />
+
+      <img width="1322" height="556" alt="image" src="https://github.com/user-attachments/assets/a240be46-efbc-48fe-ad78-00d13b3c059d" />
+
+
+## step4: Verification and Conclusion
+
+- The configuration is now complete and verified:
+
+- sam can log in and perform read, build, and configure actions on the Packages job.
+  <img width="1359" height="441" alt="image" src="https://github.com/user-attachments/assets/40155a9d-ed88-4ec2-a729-533d380da001" />
+
+  <img width="1078" height="416" alt="image" src="https://github.com/user-attachments/assets/6f04042e-b00e-4791-b841-d096b191d6e9" />
+
+  <img width="1260" height="564" alt="image" src="https://github.com/user-attachments/assets/de215a79-5e24-4008-a1f0-950603b0e167" />
+
+
+  
+
+
   
