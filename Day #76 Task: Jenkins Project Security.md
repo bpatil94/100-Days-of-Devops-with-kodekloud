@@ -28,6 +28,11 @@ This article documents the configuration process to grant fine-grained, job-spec
 Users: admin, sam, rohan exist in the Jenkins Security Realm.
 Job: Packages job exists.
 
+- login to jenkins
+  <img width="717" height="210" alt="image" src="https://github.com/user-attachments/assets/3369c243-e34a-4b3e-a90f-3956413adae0" />
+  <img width="1323" height="572" alt="image" src="https://github.com/user-attachments/assets/dccd273f-793c-4b0b-93b0-50efdc14d6e1" />
+
+
 - Global Security Configuration (The Parent ACL)
    Plugin: Matrix Authorization Strategy Plugin installed and Jenkins restarted.
 
